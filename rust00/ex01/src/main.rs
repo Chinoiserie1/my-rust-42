@@ -1,10 +1,11 @@
 fn ft_countdown(n: u32) {
     let mut decrement = n;
+
     while decrement > 0 {
         print!("{} ", decrement);
         decrement = decrement - 1;
     }
-    print!("{}\n", decrement);
+    println!("{}", decrement);
 }
 
 // fn main() {
